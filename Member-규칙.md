@@ -16,7 +16,7 @@
     - Moderator은 다음 기수로 전달하는 특수 상황 외에는 오직 한 명만 존재합니다.
 
 0. Assignee
-    - Collaborators 중 Read 권한을 갖게 됩니다.
+    - Collaborators 중 Write 권한을 갖게 됩니다.
     - 발생한 Issue들에 대해 Moderator가 해당 Issue를 배정한 경우 해당 Issue의 총 책임자가 됩니다.
         - Assignee 자신이 자신에게 부여된 Issue가 적당치 못하다고 생각하는 경우 Moderator을 태그하고 바꿔달라고 합니다.
     - 총 책임자가 된 뒤에, 다른 Assignee들 외에도 적당한 사람을 태그하여 Issue를 해결하기 위해 노력합니다.
